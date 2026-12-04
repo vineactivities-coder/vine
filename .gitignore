@@ -5,6 +5,7 @@
 /public/storage
 /storage/*.key
 /vendor
+/catalogue-*.xlsx
 .env
 .env.backup
 .env.production
